@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" role="img" aria-labelledby="title desc">
+  <title id="title">Two builds, one domain</title>
+  <desc id="desc">Choose either the Hugo output in public/ or the Quarto output in Quarto/_site/ to deploy to qiyaopan.com.</desc>
+  <rect width="620" height="400" rx="12" fill="#e3f0ee"/>
+  <g fill="none" stroke="#22404c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M43 165V60q0-9 9-9h72l17 19h125q9 0 9 9v86q0 9-9 9H52q-9 0-9-9Z" fill="#fff"/>
+    <path d="M345 165V60q0-9 9-9h72l17 19h125q9 0 9 9v86q0 9-9 9H354q-9 0-9-9Z" fill="#fff"/>
+    <path d="M159 174v59h101M461 174v59H360" stroke="#107685"/>
+    <path d="M249 223l11 10-11 10M371 223l-11 10 11 10" stroke="#107685"/>
+    <path d="M310 261v39m-10-11 10 11 10-11"/>
+    <rect x="139" y="310" width="342" height="60" rx="30" fill="#22404c"/>
+  </g>
+  <g text-anchor="middle" fill="#22404c" font-family="Georgia, serif" font-size="34">
+    <text x="159" y="116">Hugo</text>
+    <text x="461" y="116">Quarto</text>
+    <text x="310" y="242" font-size="32" font-style="italic">or</text>
+    <text x="310" y="350" fill="white" font-size="31">qiyaopan.com</text>
+  </g>
+  <g text-anchor="middle" fill="#107685" font-size="22" font-family="monospace">
+    <text x="159" y="149">public/</text>
+    <text x="461" y="149">Quarto/_site/</text>
+  </g>
+</svg>

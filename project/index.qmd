@@ -1,0 +1,16 @@
+---
+title: Projects
+archive: true
+page-class: projects
+listing:
+  fields: [title, description, date, image, categories]
+  contents: "*/index.qmd"
+  sort: "date desc"
+  template: ../_layouts/projects.ejs
+  date-format: "YYYY"
+  feed:
+    type: partial
+---
+
+::: {#listing}
+:::

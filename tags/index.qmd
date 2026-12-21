@@ -1,0 +1,6 @@
+---
+title: Tags
+matches:
+  - title: Spatial
+    url: /tags/spatial/
+---

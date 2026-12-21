@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$if(home)$$person.name$$else$$pagetitle$ | $person.name$$endif$</title>
+  $if(description)$<meta name="description" content="$description$">$endif$
+  <link rel="icon" type="image/png" href="$person.avatar$">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script defer src="/assets/site.js"></script>
+  $for(header-includes)$$header-includes$$endfor$
+</head>
+<body id="top">
+  $for(include-before)$$include-before$$endfor$
+  <a href="#main" class="skip">Skip to content</a>
+  <main class="content wrap $page-class$" id="main">
+    $if(home)$
+    $home-page.html()$
+    $elseif(bio)$
+    $bio.html()$
+    $elseif(contact)$
+    $contact.html()$
+    $elseif(archive)$
+    <header id="title-block-header" class="quarto-title-block section-head">
+      <h1 class="title">$title$</h1>
+      $if(description)$<p>$description$</p>$endif$
+      $if(rss)$<a href="index.xml" class="small-link">RSS feed ↗</a>$endif$
+    </header>
+    $if(topic)$
+    <section class="topics">
+      $for(matches)$
+      <article>
+        <h2><a href="$matches.url$">$matches.title$</a></h2>
+        $if(matches.description)$<p>$matches.description$</p>$endif$
+      </article>
+      $endfor$
+    </section>
+    $endif$
+    $body$
+    $elseif(missing)$
+    <header id="title-block-header" class="quarto-title-block section-head">
+      <h1 class="title">Page not found</h1>
+      <a href="/">Return home →</a>
+    </header>
+    $else$
+    $article.html()$
+    $endif$
+  </main>
+  <footer class="site-footer wrap">
+    <span>© $year$ $person.name$</span>
+    $if(home)$$else$
+    <a class="top" href="#top">Back to top ↑</a>
+    $social.html()$
+    $endif$
+  </footer>
+$for(include-after)$$include-after$$endfor$
+</body>
+</html>

@@ -1,0 +1,26 @@
+<article class="story">
+  <header id="title-block-header" class="quarto-title-block">
+    $if(section-name)$<a class="kicker" href="$section-url$">$section-name$</a>$endif$
+    <h1 class="title">$title$</h1>
+    $if(subtitle)$<p class="deck">$subtitle$</p>$endif$
+    $if(article-url)$<a class="more" href="$article-url$" target="_blank" rel="noopener">Read the article ↗</a>$endif$
+  </header>
+  <section class="prose">
+    $body$
+  </section>
+  $if(date)$
+  <details>
+    <summary>Details</summary>
+    <p>$minutes$ min read · $words$ words</p>
+    $if(categorylinks)$<p>Categories &nbsp; $for(categorylinks)$<a href="$categorylinks.url$">$categorylinks.label$</a>$sep$, $endfor$</p>$endif$
+    $if(taglinks)$<p>Tags &nbsp; $for(taglinks)$<a href="$taglinks.url$">$taglinks.label$</a>$sep$, $endfor$</p>$endif$
+    $if(related)$<h3>See also</h3>
+    $for(related)$<p><a href="$related.url$">$related.title$</a></p>$endfor$
+    $endif$
+  </details>
+  <nav class="pagination" aria-label="Other entries">
+    $if(newer)$<a rel="prev" href="$newer.url$">← $newer.title$</a>$endif$
+    $if(older)$<a rel="next" href="$older.url$">$older.title$ →</a>$endif$
+  </nav>
+  $endif$
+</article>

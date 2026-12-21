@@ -1,0 +1,20 @@
+```{=html}
+<div class="project-list">
+<% for (const item of items) { %>
+  <article class="entry">
+    <% if (item.image) { %>
+    <img class="project-art" src="<%- item.image %>" alt="">
+    <% } %>
+    <div class="entry-body">
+      <h2><a href="<%- item.path %>"><%- item.title %></a></h2>
+      <p><%= item.description %></p>
+      <div class="labels">
+        <% for (const tag of item.categories || []) { %>
+        <button type="button" data-topic="<%- tag %>"><%- tag %></button>
+        <% } %>
+      </div>
+    </div>
+  </article>
+<% } %>
+</div>
+```

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 186">
+<title>A shuttered restaurant with a striped awning</title>
+<defs>
+  <pattern id="shutter" width="110" height="6" patternUnits="userSpaceOnUse"><path d="M0 0 110 1M0 2h110" stroke="#111" stroke-width=".9"/></pattern>
+  <pattern id="wall" width="35" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h35M0 8h35M7 0v8M23 8v8" fill="none" stroke="#767676" stroke-width=".55"/></pattern>
+  <g id="window"><path d="M0 0h29v36H0z" fill="#161616"/><path d="M4 2v32M16 0v35M2 15h26M7 5v6M19 19v12" stroke="white" stroke-width="1.4"/><path d="M-3 36h35v4H-3z" fill="white" stroke="#111" stroke-width="2"/></g>
+  <g id="stripe"><path d="M0 0h15v28q-8 11-15 0Z" fill="#107685"/></g>
+</defs>
+<g transform="rotate(-1 180 90)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M81 8H269V163H81Z" fill="url(#wall)"/>
+<path d="M82 16l-2 147 189 1V13M81 60h188" stroke="#111" stroke-width="2" fill="none"/>
+<use href="#window" x="104" y="12"/><use href="#window" x="159" y="12"/><use href="#window" x="215" y="12"/>
+<path fill="#151515" d="m89 67 172-2 1 99H88Z"/>
+<path d="M95 89h110v70H95zm117 1 41-1v73h-41z" fill="white"/>
+<path fill="url(#shutter)" d="M95 89h110v69H95Z"/>
+<path d="M215 95h35v47h-35zm0 51h35v14h-35z"/>
+<path stroke="white" stroke-width="1.3" d="m221 116 15-16m-12 20 16-18m-9 17 9-10m-21 30h4"/>
+<path d="M85 61h179l12 26H73z" fill="#fff" stroke="#111" stroke-width="2"/>
+<g transform="translate(82 61) skewX(-6)"><use href="#stripe"/><use href="#stripe" x="30"/><use href="#stripe" x="60"/><use href="#stripe" x="90"/><use href="#stripe" x="120"/><use href="#stripe" x="150"/><path d="M178 0l17 27q-6 12-15 1Z" fill="#107685"/></g>
+<g stroke="#141414" fill="none"><path d="M77 58l191-1 1 5H76ZM25 165q106-4 300 0m-251 6 173-1m11 0h35" stroke-width="2"/>
+<path d="M267 28h38m-39-4h42l-4 5m-19 0v11m13-11v12" stroke-width="2"/>
+<path d="M274 40h33v35h-33z" fill="white" stroke-width="2"/>
+<path d="M280 56h21q-1 10-10 10t-11-10" fill="#151515"/><path d="M287 53c-4-4 4-5 1-9m5 9c-3-2 3-5 1-8"/>
+<path d="M61 163l-1-92m-7 92h18m-9-59L44 78m18 37 12-26" stroke-width="2"/></g>
+<path d="M51 116q-21-9-14-23-12-15 1-26-5-14 8-14 0-15 12-13 14 0 12 16 13 7 4 20 6 14-1 28l-9 11Z"/>
+<path d="M58 115 55 61m2 32L44 77m13 20 12-26m-13 8 7-19m-5 48-13-11" fill="none" stroke="#fff" stroke-width="1.1"/>
+<g transform="translate(148 123) rotate(-9)"><path d="M-19-5 0-19 19-5" fill="none" stroke="#111"/><path d="M-25-7h50v15h-50z" fill="#107685"/><text text-anchor="middle" fill="#fff" font-family="Georgia,serif" font-size="10" y="4">CLOSED</text></g>
+</g>
+</svg>

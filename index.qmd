@@ -1,0 +1,18 @@
+---
+home: true
+page-class: home
+image: assets/img/portrait.png
+description: I am a Ph.D. candidate in sociology at CUNY Graduate Center, studying urban sociology, immigration and computational social science.
+action: More about me
+# Build the combined RSS feed without displaying a listing.
+listing:
+  contents: ["project/*/index.qmd", "blog/*/index.qmd", "teaching/*/index.qmd"]
+  sort: "date desc"
+  fields: [title, description, date]
+  template: _layouts/feed.ejs
+  feed:
+    type: partial
+---
+
+::: {#listing}
+:::

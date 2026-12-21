@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 186">
+<title>A museum on a New York City block</title>
+<defs>
+<g id="pillar" stroke="#151515" stroke-width="1.5" fill="white" stroke-linejoin="round">
+ <path d="M0 0h23l-2 5H2ZM5 5l-2 62h17L18 5ZM3 67h17l3 5H0Z"/>
+ <path d="m8 8-1 57M12 8l-1 57m4-57 1 57" fill="none"/>
+</g>
+<pattern id="windows" width="10" height="11" patternUnits="userSpaceOnUse"><path d="M1 1v6M5 1v6" stroke="#333" stroke-width="1.8"/></pattern>
+<g id="tree">
+ <path d="M3 0q-5-18-2-43m0 19-11-21m12 8 9-22M0 0h7" fill="none" stroke="#111" stroke-width="3"/>
+ <path d="M-6-29q-20 0-15-16-11-13 0-17-5-15 5-15-1-17 12-14 12-12 19 6 13 5 6 18 14 10 0 22 5 12-15 12Z" fill="#171717"/>
+ <path d="M-9-80q-6-2-6 10m5 4q-5-2-6 7M1-30l-3-41m4 28 12-24M1-45l-12-13" stroke="#fff" stroke-width="1.3" fill="none"/>
+</g>
+</defs>
+<g stroke="#181818" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M43 153V73h24V49h37v49h14v56Zm186 1V55h12V21h6V12h12v9h8v65h12V61h26v90Z" fill="url(#windows)"/>
+<circle cx="142" cy="50" r="34" fill="#107685" stroke="none"/>
+<path d="M98 67h164l-1 80H98Z" fill="#171717"/>
+<path d="m87 69 95-48 92 48Z" stroke-width="2.5" fill="white"/>
+<path d="m108 64 73-37 71 37Z" stroke-width="2"/>
+<path d="m127 60 42-20m-35 20 29-13m73 13-45-20m33 19-23-10" stroke-width="1.4"/>
+<circle cx="180" cy="49" r="9" fill="#111"/>
+<path d="M94 70h175v9H94Z" fill="white" stroke-width="2"/>
+<path d="M101 74h158" stroke-width="4" stroke-dasharray="3 4"/>
+<path d="M162 147v-31q0-32 18-32t18 32v31Z" stroke="white" stroke-width="2"/>
+<path d="M168 147v-36q0-20 12-20t12 20v36m-13-56v53m-11-32h24" stroke="white"/>
+<use href="#pillar" x="100" y="79"/><use href="#pillar" x="133" y="79"/><use href="#pillar" x="204" y="79"/><use href="#pillar" x="237" y="79"/>
+<path d="M93 152h175l9 14H83ZM25 166h311m-243-9h178m-182 5h184m-221 9 233 1" stroke-width="2" fill="white"/>
+<use href="#tree" transform="translate(74 165) scale(.94)"/><use href="#tree" transform="translate(290 165) scale(-.81 .81)"/>
+<path d="M37 46q7-2 10 4 3-7 11-6M61 31q6 0 9 4 2-6 8-6" stroke-width="1.7"/>
+</g></svg>

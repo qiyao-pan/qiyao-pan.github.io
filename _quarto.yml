@@ -1,0 +1,85 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "**/*.qmd"
+  resources:
+    - assets/
+  preview:
+    host: 127.0.0.1
+
+website:
+  title: Qiyao Pan
+  navbar:
+    title: false
+    logo: assets/img/avatar.png
+    logo-alt: "Qiyao Pan — Home"
+    logo-href: /index.html
+    collapse-below: md
+    tools-collapse: false
+    pinned: true
+    right:
+      - text: About
+        href: about/index.qmd
+      - text: CV
+        href: cv/index.qmd
+      - text: Projects
+        href: project/index.qmd
+      - text: Teaching
+        href: teaching/index.qmd
+      - text: Blog
+        href: blog/index.qmd
+      - text: Contact
+        href: contact/index.qmd
+  search:
+    location: navbar
+    type: overlay
+  site-url: https://qiyao-pan.github.io
+  open-graph: true
+  twitter-card:
+    creator: "@qpangc"
+
+format:
+  html:
+    theme:
+      light: default
+      dark: darkly
+    respect-user-color-scheme: true
+    template: _layouts/site.html
+    template-partials:
+      - _layouts/article.html
+      - _layouts/bio.html
+      - _layouts/contact.html
+      - _layouts/home-page.html
+      - _layouts/social.html
+    toc: false
+    page-layout: custom
+    anchor-sections: false
+    code-copy: false
+    date-format: "YYYY"
+    fig-responsive: false
+    fig-cap-location: bottom
+    section-divs: false
+
+filters:
+  - _layouts/site.lua
+
+# Shared profile
+person:
+  name: Qiyao Pan
+  role: Ph.D. Candidate in Sociology
+  institution: CUNY Graduate Center
+  avatar: /assets/img/portrait.png
+  social:
+    - icon: github
+      label: GitHub
+      url: https://github.com/qiyao-pan
+    - icon: bluesky
+      label: Bluesky
+      url: https://bsky.app/profile/qpan71.bsky.social
+    - icon: x-twitter
+      label: X
+      url: https://twitter.com/qpangc
+    - icon: linkedin
+      label: LinkedIn
+      url: https://www.linkedin.com/in/qiyao-pan

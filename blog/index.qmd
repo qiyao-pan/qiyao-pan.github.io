@@ -1,0 +1,18 @@
+---
+aliases: [page/1/index.html]
+title: Blog
+archive: true
+page-class: writing
+rss: true
+listing:
+  fields: [title, description, date, image, author, topics]
+  contents: "*/index.qmd"
+  sort: "date desc"
+  template: ../_layouts/posts.ejs
+  date-format: "YYYY"
+  feed:
+    type: partial
+---
+
+::: {#listing}
+:::

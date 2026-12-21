@@ -1,0 +1,18 @@
+Hugo Apéro by Alison Hill and contributors
+https://github.com/hugo-apero/hugo-apero
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/ (see LICENSE-apero.txt)
+
+Adapted from Qiyao Pan’s local Apéro project for Quarto. The bundled Water
+stylesheet uses relative font paths and omits unused font families. The new
+page templates reproduce the site’s layouts with Quarto and Pandoc.
+
+Tachyons CSS · MIT · https://tachyons.io/
+Headroom.js by Nick Williams · MIT · https://wicky.nillia.ms/headroom.js/
+Font Awesome Free 6.5.2 by Fonticons, Inc. · https://fontawesome.com/license/free
+Commissioner and EB Garamond · SIL Open Font License 1.1 · https://openfontlicense.org/
+Petrona and Red Hat Text from Fontsource · SIL Open Font License 1.1
+https://fontsource.org/fonts/petrona · fonts/petrona-license.txt
+https://fontsource.org/fonts/red-hat-text · fonts/red-hat-text-license.txt
+
+The theme attribution covers the theme, not the site owner's content or images.

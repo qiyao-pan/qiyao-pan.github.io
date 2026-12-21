@@ -1,0 +1,14 @@
+<section class="contact">
+  <div>
+    <header id="title-block-header" class="quarto-title-block"><h1 class="title">$title$</h1></header>
+    <p>$description$</p>
+    $social.html()$
+  </div>
+  <form action="https://formspree.io/f/$form-id$" method="post" accept-charset="utf-8">
+    <label>Full name<input type="text" name="name" autocomplete="name" required></label>
+    <label>Email address<input type="email" name="_replyto" autocomplete="email" required></label>
+    <label>Message<textarea rows="6" name="message" required></textarea></label>
+    <input type="hidden" name="_subject" value="Contact Form Submission">
+    <button type="submit">$submit-label$</button>
+  </form>
+</section>

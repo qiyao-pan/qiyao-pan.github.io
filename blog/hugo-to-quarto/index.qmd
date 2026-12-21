@@ -1,0 +1,44 @@
+---
+title: "Migrating from Hugo Apéro to Quarto"
+date: 2026-12-21
+author: Qiyao Pan
+description: How I’m testing a Quarto version of mywebsite while keeping Hugo Apéro as backup.
+topics: [Quarto, Hugo, GitHub Pages]
+image: two-builds.svg
+---
+
+In [my previous post on building a website with R](../building-website/index.qmd), I mention that I liked the Quarto structure but couldn't quite find a nice theme ready to use, so I ended up building my website with blogdown and Hugo Apéro. A year later, I'm back to experimenting with Quarto again! 
+
+One benefits of the growing AI power (with caveats) is that AI knows website better than I do. With Codex, I finally made it happen. Here are a few things that I customized with the new website thanks to GPT Astra-6.3. 
+
+## What I wanted to make easier
+
+Take my [research projects](../../project/index.qmd). Each one has a title, a short description, and a longer abstract with figures. When I revise the short description, I'd like to edit it once and see the change on the Projects page. When I add a new project, I'd like it to appear in the right place without rearranging the rest of the page.
+
+In my Quarto version, each project has its own folder. The figures sit next to an `index.qmd` file, which starts with a few lines like these.
+
+```yaml
+---
+title: Proximity, Partisanship and Anti-Hate
+date: 2026-09-23
+description: How the 2021 Atlanta spa shootings affected Asian-related framing in U.S. local government public meetings
+categories: [racial discourse, Asian, COVID-19]
+---
+```
+
+The [listing](https://quarto.org/docs/websites/website-listings.html) reads the description directly from that file. I keep the date in the file so Quarto can put the newest project first without showing a date on the page. And if I want to show how I made a plot in R, I can put the code alongside the discussion in the same document.
+
+## Where does GitHub Pages come in?
+
+My website already uses GitHub Actions. When I push an update to the main branch, a workflow runs Hugo and sends the contents of the `public/` folder to GitHub Pages. Quarto does something very similar, except that its output goes into `_site/`.
+
+That small difference gave me a way to keep both versions. I can leave the Hugo project at the top of the repository and put the Quarto project in a folder called `Quarto/`. Here's how I tested them locally, running each command from the repository root.
+
+```bash
+hugo --minify
+quarto render Quarto
+```
+
+![Hugo builds public/ and Quarto builds Quarto/_site/. Only the selected folder goes to qiyaopan.com.](two-builds.svg)
+
+My plan is to use one [GitHub Pages workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) and a [repository variable](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-variables) called `PAGES_ENGINE`. I'll start with `hugo`. When I'm ready to try Quarto on the live site, I'll set it to `quarto` and run the workflow on `main`. To switch back, I'll set it to `hugo` and run it again. Changing that setting alone doesn't publish anything.

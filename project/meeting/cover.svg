@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 186">
+<title>Microphones on the floor of a public meeting</title>
+<defs>
+  <pattern id="mesh" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0 4 4M4 0 0 4" stroke="#111" stroke-width=".9"/></pattern>
+  <g id="mic" stroke="#171717" stroke-width="2" stroke-linejoin="round">
+    <path d="M-2 105Q-1 41 -28 20L-24 16Q4 40 3 105" fill="#171717"/>
+    <path d="M-3 82Q-8 39-24 26" stroke="white" fill="none" stroke-width="1"/>
+    <g transform="translate(-28 16) rotate(36)">
+      <path d="M-1-10 31-5 32 4-1 9Z" fill="#171717"/>
+      <path d="M6-6 29-3" stroke="white" stroke-width="1.2"/>
+      <ellipse rx="14" ry="13" fill="white"/>
+      <ellipse rx="13" ry="12" fill="url(#mesh)"/>
+      <path d="M-3-13Q-8 0-3 13" stroke-width="4" fill="white"/>
+    </g>
+    <path d="M-25 107Q-21 95 1 96T26 107Q0 112-25 107" fill="#171717"/>
+    <path d="M-19 103Q-13 99-2 99" stroke="white" fill="none" stroke-width="1.3"/>
+  </g>
+</defs>
+<path d="M12 162q59-4 150-1t186 0M58 167q117 3 244-1M105 173l146-2" fill="none" stroke="#111" stroke-width="1.6"/>
+<use href="#mic" transform="translate(98 77) scale(.78)"/>
+<use href="#mic" transform="translate(181 43) scale(1.1)"/>
+<use href="#mic" transform="translate(265 70) scale(-.84 .84)"/>
+<g fill="none" stroke="#151515" stroke-linecap="round" stroke-width="2">
+<path d="M65 69C27 68 33 21 92 25Q129 27 124 48Q122 68 87 71L93 86 72 69Z"/>
+<path d="M57 43q9-8 11 0t10-2q6-8 8 0t7-1 11 1M61 55q8-8 10-1t9 0 12-1"/>
+<path d="M227 41C211 3 310 2 315 33Q321 60 266 60L248 74 252 57Q232 55 227 41Z"/>
+<path d="M245 31q6-7 9 1t10-2 8 2 10-2 12 2M250 41q6-8 9 0t9 0 12 0" stroke-width="1.6"/>
+</g>
+<path d="M113 34C119 3 209-1 211 32Q215 58 168 59L155 75 155 58Q111 54 113 34Z" fill="#107685"/>
+<path d="M132 29q5-8 8-1t8-1 8-1 8 1 8-2 7 1 10-1M137 41q4-7 7-1t9-1 7 1 8 0 11-2" fill="none" stroke="#fff" stroke-width="2"/>
+</svg>

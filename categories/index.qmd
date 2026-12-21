@@ -1,0 +1,14 @@
+---
+title: Categories
+matches:
+  - title: Racial Discourse
+    url: /categories/racial-discourse/
+  - title: COVID-19
+    url: /categories/covid-19/
+  - title: Asian
+    url: /categories/asian/
+  - title: Urban
+    url: /categories/urban/
+  - title: Immigration
+    url: /categories/immigration/
+---
