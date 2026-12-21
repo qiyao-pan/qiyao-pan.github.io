@@ -3,3 +3,8 @@
 .RData
 .Ruserdata
 .DS_Store
+
+# Local Hugo build outputs
+/public/
+/resources/_gen/
+/.hugo_build.lock
