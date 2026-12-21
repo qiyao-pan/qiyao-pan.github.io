@@ -1,1 +1,21 @@
-// Override this file to add your own SCSS styling.
+// Homepage portrait
+.home .page-main img[src$="img/portfolio.png"] {
+  width: 307px;
+  max-width: 100%;
+  height: auto;
+
+  // Remove only the white background.
+  @supports (mask-composite: subtract) and (mask-mode: luminance) {
+    mask-image: url("img/portrait-interior.svg"), linear-gradient(white, white), url("img/portfolio.png");
+    mask-mode: alpha, alpha, luminance;
+    mask-size: 100% 100%;
+    mask-composite: add, subtract, add;
+  }
+}
+
+@media (max-width: 60em) {
+  .home .page-main .tr:has(> img[src$="img/portfolio.png"]) {
+    margin-inline: 0;
+    text-align: center;
+  }
+}

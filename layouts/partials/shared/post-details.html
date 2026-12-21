@@ -1,0 +1,21 @@
+{{- /* Keep the publication date here even when headers and listings omit it. */ -}}
+<details class="f6 fw7 input-reset">
+  <summary class="pointer">Details</summary>
+  <dl class="lh-copy fw5">
+    {{ if not .PublishDate.IsZero }}
+    <dt class="fw7">Posted on:</dt>
+    <dd class="ml0"><time datetime="{{ .PublishDate.Format "2006-01-02" }}">{{ .PublishDate.Format "January 2, 2006" }}</time></dd>
+    {{ end }}
+    {{ range $taxonomy := slice "categories" "tags" }}
+      {{ with $.GetTerms $taxonomy }}
+      <dt class="fw7 mt2">{{ $taxonomy | humanize }}:</dt>
+      <dd class="ml0">
+        {{- range $i, $term := . -}}
+          {{- if $i }}, {{ end -}}
+          <a href="{{ $term.RelPermalink }}">{{ index ($.Param $taxonomy) $i }}</a>
+        {{- end -}}
+      </dd>
+      {{ end }}
+    {{ end }}
+  </dl>
+</details>

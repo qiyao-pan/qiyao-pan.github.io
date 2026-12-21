@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- CSS mask in the coordinates of the original square portrait.
+       The outer hair strands come from the PNG's luminance. -->
+  <path fill="white" d="M522 160
+    C497 138 418 175 383 222 Q347 274 315 371
+    L307 392 303 443 313 519 320 563 325 611 323 697 309 757
+    Q258 774 226 797 Q210 815 188 945
+    L415 969 745 967 923 956
+    Q913 874 895 810 L885 798 849 773 824 759 785 742
+    L758 732 762 663 763 491
+    C762 413 740 346 710 275 C669 188 585 139 522 160Z"/>
+</svg>
