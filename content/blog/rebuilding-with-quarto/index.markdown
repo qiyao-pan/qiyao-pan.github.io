@@ -11,7 +11,7 @@ At the end of my previous post [building a website with R](/blog/building-websit
 
 This time I was curious about something else. Since I already have a website that I like, how much work would it take to make a Quarto version of it with the help of AI?
 
-Well, if you're reading this post on my website, you're still looking at the Hugo version. I now have a Quarto version sitting right next to it on my computer. I can take my time deciding which one I like better.
+Well, if you're reading this post on my website, you're still looking at the Hugo version. But now I have a Quarto version sitting right next to it on my computer (still deciding which one I like better).
 
 ## What did I ask AI to do?
 
