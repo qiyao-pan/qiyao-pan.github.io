@@ -19,3 +19,13 @@
     text-align: center;
   }
 }
+
+// Project grid
+.list-grid .blog-content {
+  width: 94%;
+  max-width: 58rem;
+
+  h1 a {
+    text-wrap: balance;
+  }
+}
