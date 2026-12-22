@@ -1,0 +1,37 @@
+.post-body .highlight pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin-top: 0;
+}
+.post-body .highlight pre code > span > span { min-width: 0; }
+.example-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  background: #f4f9f8;
+  color: #22404c;
+  border: 1px solid #d4e1df;
+  padding: .45rem .85rem;
+  line-height: 1.4;
+}
+.example-tools code {
+  font: .8rem/1.5 monospace;
+  overflow-wrap: anywhere;
+}
+.example-tools button, .prompt-copy {
+  line-height: 1.5;
+  font-family: inherit;
+  font-size: .85rem;
+  font-weight: 600;
+  color: #12636a;
+  border: 1px solid #9cbbb9;
+  border-radius: .25rem;
+  background: #fff;
+  cursor: pointer;
+  padding: .3rem .65rem;
+}
+.example-tools button:hover, .prompt-copy:hover { background: #e3f0ee; }
+@media (max-width: 480px) {
+  .post-body .highlight pre { padding: .65rem; font-size: .8rem; }
+}
