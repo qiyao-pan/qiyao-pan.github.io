@@ -1,10 +1,11 @@
 ---
-title: "A fun experiment: Rebuilding my website with AI"
-excerpt: "Notes on using AI to migrate my website to Quarto!"
-date: 2026-12-22
+title: "Rebuilding my website with AI"
 author: "Qiyao Pan"
+date: "2026-12-22"
+output: pdf_document
 draft: false
 layout: single
+excerpt: Notes on using AI to migrate my website to Quarto
 ---
 
 At the end of my previous post [building a website with R](/blog/building-website/), I mentioned that I liked Quarto quite a bit, but couldn't find a theme that I was entirely satisfied with. So I ended up building my website with the blogdown package and Hugo Apéro. A year later, I'm back to experimenting with Quarto again!
@@ -123,7 +124,7 @@ Keep the original files and wording intact.
 Show me the local preview and any broken links.
 ```
 
-You can also copy the instructions into a chat with an AI assistant that has access to your website files. Enjoy the experiment!
+You can also copy the instructions into a chat with an AI assistant that has access to your website files. Enjoy the exercise!
 
 <link rel="stylesheet" href="examples.css">
 <script src="copy-examples.js" defer></script>
