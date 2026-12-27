@@ -87,6 +87,6 @@ quarto preview
 
 I put the steps together in a [Hugo Apéro to Quarto skill for Codex](rebuild-in-quarto.zip). Unzip it and place the `hugo-apero-to-quarto` folder inside `.agents/skills/` in your workspace. You can read the instructions in `SKILL.md` or use the skill in Codex with this prompt.
 
-> Use `$hugo-apero-to-quarto` to migrate my Hugo Apéro website to a separate Quarto folder. Show me the two folder structures, preview the new site and check my old links. Keep the original site intact and don't publish anything.
+> Use `$hugo-apero-to-quarto` to migrate my Hugo Apéro website to a separate Quarto folder. (Optional: Show me the two folder structures, preview the new site and check my old links.)
 
 <script src="copy-examples.js" defer></script>
