@@ -30,14 +30,15 @@
   for (const block of body.querySelectorAll('.highlight')) {
     const code = block.querySelector('pre code');
     if (!code) continue;
-    const text = code.textContent;
     const label = document.createElement('code');
-    if (text.startsWith('quarto-example/')) continue;
-    if (code.dataset.lang === 'markdown') label.textContent = 'project/cultural/index.qmd';
-    else if (code.dataset.lang === 'yaml') label.textContent = 'project/index.qmd';
-    else if (code.dataset.lang === 'r') label.textContent = 'R console';
-    else if (code.dataset.lang === 'bash') label.textContent = 'Terminal';
-    else label.textContent = 'Prompt';
+    const previous = block.previousElementSibling;
+    const filename = previous?.matches('p') && previous.querySelector(':scope > code:only-child');
+    if (filename && previous.textContent.trim() === filename.textContent) {
+      label.textContent = filename.textContent;
+      previous.remove();
+    } else {
+      label.textContent = {r: 'R console', bash: 'Terminal'}[code.dataset.lang] || 'Code';
+    }
     const bar = document.createElement('div');
     bar.className = 'example-tools';
     bar.append(label, copyButton(code, 'Copy'));

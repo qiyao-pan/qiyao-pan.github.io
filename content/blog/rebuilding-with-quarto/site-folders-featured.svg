@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 322" role="img" aria-labelledby="title">
+  <title id="title">Comparing the Hugo Apéro and Quarto website folders</title>
+  <rect width="480" height="322" rx="10" fill="#c9e1da"/>
+  <g stroke="#174452" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#f8d898" d="M38 113V73h63l20 18h90v143H38Z"/>
+    <path fill="#fffdf7" d="M64 58h84l24 24v97H64ZM148 58v24h24"/>
+    <path fill="none" stroke="#347678" d="M81 95h51m-51 14h68"/>
+    <path fill="#f8d898" d="M38 234 28 125h176l7 109Z"/>
+    <path fill="#86c1b7" d="M273 153v-40h63l20 18h90v143H273Z"/>
+    <path fill="#fffdf7" d="M299 98h84l24 24v97H299ZM383 98v24h24"/>
+    <path fill="none" stroke="#347678" d="M316 135h51m-51 14h68"/>
+    <path fill="#86c1b7" d="m273 274-10-109h176l7 109Z"/>
+    <path fill="none" d="M203 55q59-45 118 17m-25-2 25 2-2-24"/>
+  </g>
+  <g font-family="Georgia, serif" font-size="28" fill="#163a48" text-anchor="middle">
+    <text x="118" y="174">Hugo Apéro</text>
+    <text x="353" y="214">Quarto</text>
+    <g font-family="monospace" font-size="17">
+      <text x="118" y="205">config.toml</text>
+      <text x="353" y="245">_quarto.yml</text>
+    </g>
+  </g>
+</svg>

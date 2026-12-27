@@ -35,3 +35,38 @@
 @media (max-width: 480px) {
   .post-body .highlight pre { padding: .65rem; font-size: .8rem; }
 }
+
+.folder-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: .8rem;
+  margin: 1.5rem 0;
+}
+.folder-pair > div {
+  min-width: 0;
+  background: #f4f9f8;
+  border: 1px solid #c4dad8;
+  padding: .85rem;
+}
+.folder-pair strong {
+  display: block;
+  color: #22404c;
+  border-bottom: 1px solid #c4dad8;
+  font: 600 1.25rem/1.4 Georgia, serif;
+  padding-bottom: .45rem;
+}
+.post-body .folder-pair pre {
+  margin: .65rem 0 0;
+  padding: 0;
+  background: transparent;
+  font: clamp(.68rem, 3.5vw, .91rem)/1.6 ui-monospace, Menlo, monospace;
+  color: #22404c;
+  overflow-x: auto;
+}
+.folder-pair b {
+  color: #095c59;
+  background: #d3ece4;
+}
+.example-tools button { flex: none; }
+.post-body blockquote .prompt-copy { margin-bottom: .45rem; }
+.post-body p code { overflow-wrap: anywhere; }
