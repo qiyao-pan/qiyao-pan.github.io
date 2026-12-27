@@ -10,7 +10,7 @@ excerpt: Notes on moving my website from Hugo Apéro to Quarto
 
 At the end of my previous post on [building a website with R](/blog/building-website/), I mentioned how much I liked Quarto's flexibility (but eventually went with Hugo Apéro). A year later, I'm back to experimenting with Quarto!
 
-How much work would it take to rebuild my website in Quarto with the help of AI? Well, tt's way faster than when I first built the website. You're still looking at the Hugo version, but I have a Quarto version sitting right next to it on my computer.
+How much work would it take to rebuild my website in Quarto with the help of AI? Well, it's way faster than when I did the first try last year. You're still looking at the Hugo version, but I have a Quarto version sitting right next to it on my computer.
 
 ## Where did the content folder go?
 
