@@ -5,7 +5,7 @@ date: "2026-12-22"
 output: pdf_document
 draft: false
 layout: single
-excerpt: Notes on moving my website from Hugo Apéro to Quarto with the help of AI
+excerpt: Notes on moving my website from Hugo Apéro to Quarto
 ---
 
 At the end of my previous post on [building a website with R](/blog/building-website/), I mentioned how much I liked Quarto's flexibility (but eventually went with Hugo Apéro). A year later, I'm back to experimenting with Quarto!
